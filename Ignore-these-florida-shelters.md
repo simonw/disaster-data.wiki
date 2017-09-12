@@ -1,1 +1,0 @@
-http://maps.google.com/maps?saddr=&daddr=29.64561910,-82.30990870
